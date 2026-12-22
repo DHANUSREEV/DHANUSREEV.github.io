@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#3b0a1a"/>
+  <rect x="5" y="5" width="54" height="54" rx="12" fill="none" stroke="#f5eddc" stroke-width="2"/>
+  <text x="11" y="43" fill="#f5eddc" font-family="Arial,sans-serif" font-weight="bold" font-size="27" letter-spacing="-2">DV</text>
+  <circle cx="50" cy="44" r="2.5" fill="#f5eddc"/>
+</svg>
