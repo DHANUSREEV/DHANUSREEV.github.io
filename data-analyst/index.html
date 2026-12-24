@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3b0a1a">
+  <meta name="description" content="Dhanusree V, Data Analyst portfolio. Explore Python, SQL, Power BI projects and the story behind them.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dhanusree V — Data Analyst">
+  <meta property="og:description" content="From raw data to clear decisions. Explore Dhanusree V’s projects, toolkit and journey.">
+  <meta property="og:image" content="https://dhanusreev.github.io/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dhanusree V — Data Analyst">
+  <meta name="twitter:description" content="From raw data to clear decisions.">
+  <meta name="twitter:image" content="https://dhanusreev.github.io/social-preview.png">
+  <title>Dhanusree V — Data Analyst Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    try {
+      const theme = localStorage.getItem('dhanusree-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>
+    @media(max-width:1000px) {
+      .main-nav { display:flex; position:static; flex-wrap:wrap; border:0; box-shadow:none; padding:.4rem 0; }
+      .header-inner { flex-wrap:wrap; height:auto; padding-block:.5rem; }
+      .site-header { position:relative; height:auto; }
+      .header-actions,.scene-rail,.quick-contact { display:none; }
+      .hero { padding-top:2rem; }
+    }
+  </style></noscript>
+  <script src="script.js" defer></script>
+  <script src="portrait-motion.js" defer></script>
+</head>
+<body>
+<svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <!-- Monochrome vector marks keep the portfolio palette consistent. -->
+  <symbol id="mark-python" viewBox="0 0 48 48"><path fill="currentColor" transform="scale(2)" d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></symbol>
+  <symbol id="mark-sql" viewBox="0 0 48 48">
+    <g fill="none" stroke="currentColor" stroke-width="2.5"><ellipse cx="24" cy="10" rx="16" ry="6"/><path d="M8 10v25c0 8 32 8 32 0V10M8 22c0 8 32 8 32 0"/></g>
+    <text x="24" y="29" fill="currentColor" text-anchor="middle" font-size="9" font-weight="bold" font-family="Arial">SQL</text>
+  </symbol>
+  <symbol id="mark-postgres" viewBox="0 0 48 48"><path fill="currentColor" transform="scale(2)" d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z"/></symbol>
+  <symbol id="mark-powerbi" viewBox="0 0 48 48">
+    <rect x="5" y="26" width="12" height="17" rx="3" fill="currentColor" opacity=".6"/><rect x="16" y="16" width="13" height="27" rx="3" fill="currentColor" opacity=".82"/><rect x="28" y="5" width="14" height="38" rx="3" fill="currentColor"/>
+  </symbol>
+  <symbol id="mark-aws" viewBox="0 0 48 48">
+    <text x="24" y="27" fill="currentColor" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" letter-spacing="-2">aws</text>
+    <path d="M7 32c10 8 23 8 34-1m-8-1 8 1-3 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="mark-azure" viewBox="0 0 48 48"><path fill="currentColor" transform="scale(2)" d="M22.379 23.343a1.62 1.62 0 0 0 1.536-2.14v.002L17.35 1.76A1.62 1.62 0 0 0 15.816.657H8.184A1.62 1.62 0 0 0 6.65 1.76L.086 21.204a1.62 1.62 0 0 0 1.536 2.139h4.741a1.62 1.62 0 0 0 1.535-1.103l.977-2.892 4.947 3.675c.28.208.618.32.966.32m-3.084-12.531 3.624 10.739a.54.54 0 0 1-.51.713v-.001h-.03a.54.54 0 0 1-.322-.106l-9.287-6.9h4.853m6.313 7.006c.116-.326.13-.694.007-1.058L9.79 1.76a1.722 1.722 0 0 0-.007-.02h6.034a.54.54 0 0 1 .512.366l6.562 19.445a.54.54 0 0 1-.338.684"/></symbol>
+  <symbol id="mark-git" viewBox="0 0 48 48">
+    <path fill="currentColor" fill-rule="evenodd" d="M24 2 46 24 24 46 2 24 24 2Zm-8 10-3 3 7 7v10a4 4 0 1 0 4 0v-7l8 8 3-3-9-9a4 4 0 0 0-4-5l-6-4Z"/>
+  </symbol>
+  <symbol id="mark-github" viewBox="0 0 48 48"><path fill="currentColor" transform="scale(2)" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  <symbol id="mark-postman" viewBox="0 0 48 48"><path fill="currentColor" transform="scale(2)" d="M13.527.099C6.955-.744.942 3.9.099 10.473c-.843 6.572 3.8 12.584 10.373 13.428 6.573.843 12.587-3.801 13.428-10.374C24.744 6.955 20.101.943 13.527.099zm2.471 7.485a.855.855 0 0 0-.593.25l-4.453 4.453-.307-.307-.643-.643c4.389-4.376 5.18-4.418 5.996-3.753zm-4.863 4.861l4.44-4.44a.62.62 0 1 1 .847.903l-4.699 4.125-.588-.588zm.33.694l-1.1.238a.06.06 0 0 1-.067-.032.06.06 0 0 1 .01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074 0 0 1-.085-.039.072.072 0 0 1 .013-.093zm-3.646 6.058a.076.076 0 0 1-.069-.083.077.077 0 0 1 .022-.046h.002l.946-.946 1.222 1.222-2.123-.147zm2.425-1.256a.228.228 0 0 0-.117.256l.203.865a.125.125 0 0 1-.211.117h-.003l-.934-.934-.294-.295 3.762-3.758 1.82-.393.874.874c-1.255 1.102-2.971 2.201-5.1 3.268zm5.279-3.428h-.002l-.839-.839 4.699-4.125a.952.952 0 0 0 .119-.127c-.148 1.345-2.029 3.245-3.977 5.091zm3.657-6.46l-.003-.002a1.822 1.822 0 0 1 2.459-2.684l-1.61 1.613a.119.119 0 0 0 0 .169l1.247 1.247a1.817 1.817 0 0 1-2.093-.343zm2.578 0a1.714 1.714 0 0 1-.271.218h-.001l-1.207-1.207 1.533-1.533c.661.72.637 1.832-.054 2.522zM18.855 6.05a.143.143 0 0 0-.053.157.416.416 0 0 1-.053.45.14.14 0 0 0 .023.197.141.141 0 0 0 .084.03.14.14 0 0 0 .106-.05.691.691 0 0 0 .087-.751.138.138 0 0 0-.194-.033z"/></symbol>
+  <symbol id="mark-linux" viewBox="0 0 48 48"><path fill="currentColor" transform="scale(2)" d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139zm.529 3.405h.013c.213 0 .396.062.584.198.19.135.33.332.438.533.105.259.158.459.166.724 0-.02.006-.04.006-.06v.105a.086.086 0 01-.004-.021l-.004-.024a1.807 1.807 0 01-.15.706.953.953 0 01-.213.335.71.71 0 00-.088-.042c-.104-.045-.198-.064-.284-.133a1.312 1.312 0 00-.22-.066c.05-.06.146-.133.183-.198.053-.128.082-.264.088-.402v-.02a1.21 1.21 0 00-.061-.4c-.045-.134-.101-.2-.183-.333-.084-.066-.167-.132-.267-.132h-.016c-.093 0-.176.03-.262.132a.8.8 0 00-.205.334 1.18 1.18 0 00-.09.4v.019c.002.089.008.179.02.267-.193-.067-.438-.135-.607-.202a1.635 1.635 0 01-.018-.2v-.02a1.772 1.772 0 01.15-.768c.082-.22.232-.406.43-.533a.985.985 0 01.594-.2zm-2.962.059h.036c.142 0 .27.048.399.135.146.129.264.288.344.465.09.199.14.4.153.667v.004c.007.134.006.2-.002.266v.08c-.03.007-.056.018-.083.024-.152.055-.274.135-.393.2.012-.09.013-.18.003-.267v-.015c-.012-.133-.04-.2-.082-.333a.613.613 0 00-.166-.267.248.248 0 00-.183-.064h-.021c-.071.006-.13.04-.186.132a.552.552 0 00-.12.27.944.944 0 00-.023.33v.015c.012.135.037.2.08.334.046.134.098.2.166.268.01.009.02.018.034.024-.07.057-.117.07-.176.136a.304.304 0 01-.131.068 2.62 2.62 0 01-.275-.402 1.772 1.772 0 01-.155-.667 1.759 1.759 0 01.08-.668 1.43 1.43 0 01.283-.535c.128-.133.26-.2.418-.2zm1.37 1.706c.332 0 .733.065 1.216.399.293.2.523.269 1.052.468h.003c.255.136.405.266.478.399v-.131a.571.571 0 01.016.47c-.123.31-.516.643-1.063.842v.002c-.268.135-.501.333-.775.465-.276.135-.588.292-1.012.267a1.139 1.139 0 01-.448-.067 3.566 3.566 0 01-.322-.198c-.195-.135-.363-.332-.612-.465v-.005h-.005c-.4-.246-.616-.512-.686-.71-.07-.268-.005-.47.193-.6.224-.135.38-.271.483-.336.104-.074.143-.102.176-.131h.002v-.003c.169-.202.436-.47.839-.601.139-.036.294-.065.466-.065zm2.8 2.142c.358 1.417 1.196 3.475 1.735 4.473.286.534.855 1.659 1.102 3.024.156-.005.33.018.513.064.646-1.671-.546-3.467-1.089-3.966-.22-.2-.232-.335-.123-.335.59.534 1.365 1.572 1.646 2.757.13.535.16 1.104.021 1.67.067.028.135.06.205.067 1.032.534 1.413.938 1.23 1.537v-.043c-.06-.003-.12 0-.18 0h-.016c.151-.467-.182-.825-1.065-1.224-.915-.4-1.646-.336-1.77.465-.008.043-.013.066-.018.135-.068.023-.139.053-.209.064-.43.268-.662.669-.793 1.187-.13.533-.17 1.156-.205 1.869v.003c-.02.334-.17.838-.319 1.35-1.5 1.072-3.58 1.538-5.348.334a2.645 2.645 0 00-.402-.533 1.45 1.45 0 00-.275-.333c.182 0 .338-.03.465-.067a.615.615 0 00.314-.334c.108-.267 0-.697-.345-1.163-.345-.467-.931-.995-1.788-1.521-.63-.4-.986-.87-1.15-1.396-.165-.534-.143-1.085-.015-1.645.245-1.07.873-2.11 1.274-2.763.107-.065.037.135-.408.974-.396.751-1.14 2.497-.122 3.854a8.123 8.123 0 01.647-2.876c.564-1.278 1.743-3.504 1.836-5.268.048.036.217.135.289.202.218.133.38.333.59.465.21.201.477.335.876.335.039.003.075.006.11.006.412 0 .73-.134.997-.268.29-.134.52-.334.74-.4h.005c.467-.135.835-.402 1.044-.7zm2.185 8.958c.037.6.343 1.245.882 1.377.588.134 1.434-.333 1.791-.765l.211-.01c.315-.007.577.01.847.268l.003.003c.208.199.305.53.391.876.085.4.154.78.409 1.066.486.527.645.906.636 1.14l.003-.007v.018l-.003-.012c-.015.262-.185.396-.498.595-.63.401-1.746.712-2.457 1.57-.618.737-1.37 1.14-2.036 1.191-.664.053-1.237-.2-1.574-.898l-.005-.003c-.21-.4-.12-1.025.056-1.69.176-.668.428-1.344.463-1.897.037-.714.076-1.335.195-1.814.12-.465.308-.797.641-.984l.045-.022zm-10.814.049h.01c.053 0 .105.005.157.014.376.055.706.333 1.023.752l.91 1.664.003.003c.243.533.754 1.064 1.189 1.637.434.598.77 1.131.729 1.57v.006c-.057.744-.48 1.148-1.125 1.294-.645.135-1.52.002-2.395-.464-.968-.536-2.118-.469-2.857-.602-.369-.066-.61-.2-.723-.4-.11-.2-.113-.602.123-1.23v-.004l.002-.003c.117-.334.03-.752-.027-1.118-.055-.401-.083-.71.043-.94.16-.334.396-.4.69-.533.294-.135.64-.202.915-.47h.002v-.002c.256-.268.445-.601.668-.838.19-.201.38-.336.663-.336zm7.159-9.074c-.435.201-.945.535-1.488.535-.542 0-.97-.267-1.28-.466-.154-.134-.28-.268-.373-.335-.164-.134-.144-.333-.074-.333.109.016.129.134.199.2.096.066.215.2.36.333.292.2.68.467 1.167.467.485 0 1.053-.267 1.398-.466.195-.135.445-.334.648-.467.156-.136.149-.267.279-.267.128.016.034.134-.147.332a8.097 8.097 0 01-.69.468zm-1.082-1.583V5.64c-.006-.02.013-.042.029-.05.074-.043.18-.027.26.004.063 0 .16.067.15.135-.006.049-.085.066-.135.066-.055 0-.092-.043-.141-.068-.052-.018-.146-.008-.163-.065zm-.551 0c-.02.058-.113.049-.166.066-.047.025-.086.068-.14.068-.05 0-.13-.02-.136-.068-.01-.066.088-.133.15-.133.08-.031.184-.047.259-.005.019.009.036.03.03.05v.02h.003z"/></symbol>
+  <symbol id="mark-agile" viewBox="0 0 48 48">
+    <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21A17 17 0 0 1 36 10l4 5m-9-1 9 1-1-9M41 27A17 17 0 0 1 12 38l-4-5m9 1-9-1 1 9"/></g>
+  </symbol>
+  <symbol id="mark-docs" viewBox="0 0 48 48">
+    <path d="M9 5h21l9 9v29H9V5Zm21 0v10h9M15 23h17m-17 6h17m-17 6h12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="mark-collection" viewBox="0 0 48 48">
+    <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 26v13h32V26M24 5v25m-8-8 8 8 8-8M8 33h9m14 0h9"/></g>
+  </symbol>
+  <symbol id="mark-microsoft" viewBox="0 0 48 48"><path fill="currentColor" transform="scale(2)" d="M0 0v11.408h11.408V0zm12.594 0v11.408H24V0zM0 12.594V24h11.408V12.594zm12.594 0V24H24V12.594z"/></symbol>
+  <symbol id="mark-accenture" viewBox="0 0 48 48">
+    <path d="m12 9 23 12-23 12" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="mark-future" viewBox="0 0 48 48">
+    <path d="M7 39V9h22v6H14v6h13v6H14v12H7Zm23-22h11v6h-5v16h-6V17Z" fill="currentColor"/>
+  </symbol>
+  <symbol id="mark-nptel" viewBox="0 0 48 48">
+    <path d="M5 13c8-2 14 0 19 5 5-5 11-7 19-5v22c-8-2-14 0-19 5-5-5-11-7-19-5V13Zm19 5v22M10 18c5 0 8 1 11 4m6 0c3-3 6-4 11-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M18 5h12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+<symbol id="mark-java" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M10 27h25c-1 9-5 12-13 12s-11-4-12-12Zm25 2c10-2 9 7-2 7M7 43c9 3 23 3 33-1M23 23c-10-7 12-9 4-17M29 22c-3-4 10-8 8-16"/></g></symbol>
+<symbol id="mark-windows" viewBox="0 0 48 48"><path fill="currentColor" d="M4 9l18-3v17H4zm21-3 19-3v20H25zM4 26h18v17L4 40zm21 0h19v20l-19-3z"/></symbol>
+<symbol id="mark-clean" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h34M12 22h24M18 32h12M31 36l4 4 8-10"/></g></symbol>
+<symbol id="mark-eda" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 39V9m0 30h34M12 31l8-11 8 5 12-17"/><circle cx="20" cy="20" r="2"/><circle cx="28" cy="25" r="2"/></g></symbol>
+<symbol id="mark-quality" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5l16 6v12c0 10-7 16-16 20C15 39 8 33 8 23V11l16-6zM15 23l6 6 13-14"/></g></symbol>
+<symbol id="mark-model" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="5" width="18" height="12" rx="2"/><rect x="3" y="31" width="18" height="12" rx="2"/><rect x="27" y="31" width="18" height="12" rx="2"/><path d="M24 17v8M12 31v-6h24v6"/></g></symbol>
+</svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <!-- Opening curtain: the portfolio remains available if JavaScript is disabled. -->
+  <div class="intro-overlay opening-curtain" hidden>
+    <div class="opening-name" aria-hidden="true"><span id="opening-typed"></span><i></i></div>
+    <button type="button" id="skip-intro">Skip intro ↗</button>
+  </div>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#hero" aria-label="Dhanusree V, home"><span class="brand-mark">DV<span>.</span></span><span>Dhanusree V</span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Work</a><a href="#dashboards">Dashboards</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="square" id="command-open" aria-label="Open command palette" title="Search chapters (Ctrl or Cmd K)">⌘</button>
+        <button type="button" class="square" id="theme-toggle" aria-label="Switch to light theme">◐</button>
+        <button type="button" class="square menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-controls="main-nav" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <nav class="scene-rail" aria-label="Scene navigation">
+    <a href="#hero" aria-label="Scene 1, Raw data"><span>Raw data</span></a>
+    <a href="#about" aria-label="Scene 2, The analyst"><span>The analyst</span></a>
+    <a href="#skills" aria-label="Scene 3, The toolkit"><span>The toolkit</span></a>
+    <a href="#projects" aria-label="Scene 4, The work"><span>The work</span></a>
+    <a href="#dashboards" aria-label="Scene 5, The insights"><span>The insights</span></a>
+    <a href="#journey" aria-label="Scene 6, The path"><span>The path</span></a>
+    <a href="#contact" aria-label="Scene 7, Let’s talk"><span>Let’s talk</span></a>
+  </nav>
+  <main id="main">
+    <!-- Scene 1: The opening landscape uses illustrative geometry, not measured data. -->
+    <section id="hero" class="scene hero" data-scene="Raw data">
+      <div class="hero-aurora" aria-hidden="true"></div>
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><i class="pulse-dot"></i> Dhanusree V · Data Analyst portfolio</p>
+          <h1><span class="sr-only">I turn data into clear answers.</span><span id="typed-title" aria-hidden="true">I turn data into <em>clear answers.</em></span></h1>
+          <p class="hero-role">Data Analyst | Python | SQL | Power BI</p>
+          <p class="hero-description">From raw data to clear decisions.</p>
+          <div class="button-row">
+            <a class="btn primary magnetic" href="#projects">View Work <span>↗</span></a>
+            <button class="btn secondary magnetic" type="button" id="resume-open">Preview Resume <span>↗</span></button>
+            <a class="btn quiet" href="resume.pdf" download>Download Resume ↓</a>
+          </div>
+        </div>
+        <!-- The portrait is a transparent cutout. Audio plays only on request. -->
+        <div class="portrait-stage" data-video="">
+          <div class="portrait-frame">
+            <div class="portrait-atmosphere" aria-hidden="true"></div>
+            <div class="portrait-topline" aria-hidden="true"><span>Portrait / 01</span><span>DV</span></div>
+            <div class="portrait-person">
+              <img id="portrait-image" src="portrait-cutout.png" alt="Portrait of Dhanusree V" width="590" height="695">
+              <canvas id="portrait-lips" width="590" height="695" aria-hidden="true"></canvas>
+            </div>
+            <video playsinline controls preload="none" hidden aria-label="Dhanusree V introduction"></video>
+            <div class="intro-player">
+              <audio id="intro-audio" src="intro.mp3" preload="metadata"></audio>
+              <button type="button" id="intro-audio-toggle" aria-pressed="false">Play introduction</button>
+              <div class="player-track"><input id="intro-audio-seek" type="range" min="0" max="1000" value="0" aria-label="Seek in introduction"><span id="intro-audio-time">0:00 / 0:00</span></div>
+              <noscript><audio controls src="intro.mp3">Your browser does not support audio playback.</audio></noscript>
+            </div>
+          </div>
+          <div class="portrait-caption"><span>Data Analyst portfolio</span><button type="button" class="portrait-play" hidden>Play video ▶</button></div>
+        </div>
+      </div>
+      <div class="wrap hero-bottom"><a href="#about" class="scroll-cue"><span>↓</span> Scroll to explore</a><span class="availability"><i class="pulse-dot"></i> Available for Data Analyst roles</span><span>01 / 07</span></div>
+      <div class="wrap kpi-strip" aria-label="Portfolio highlights">
+        <div><strong data-count="8.6" data-decimals="1">8.6</strong><span>CGPA</span></div><div><strong data-count="1">1</strong><span>IEEE paper</span></div><div><strong data-count="3" data-suffix="rd">3rd</strong><span>Hackathon prize</span></div><div><strong data-count="6">6</strong><span>Listed credentials</span></div>
+      </div>
+    </section>
+
+    <!-- Scene 2: All numbers below come from the supplied portfolio. -->
+    <section id="about" class="scene about" data-scene="The analyst">
+      <div class="wrap">
+        <div class="scene-heading"><p class="eyebrow">02 / The analyst</p><h2>The person behind<br><em>the analysis.</em></h2></div>
+        <div class="about-grid">
+          <article class="glass about-story">
+            <span class="card-kicker">My foundation</span>
+            <p class="story-text">I’m Dhanusree V, a final-year B.E. Computer Science and Engineering student at Panimalar Engineering College, Chennai, graduating in 2027.</p>
+            <p>I work with data collection and scraping, cleaning, exploratory analysis, log analysis and quality checks. Through Python, SQL and Power BI, I connect that foundation to practical analysis. I published an IEEE research paper at ICAAIC 2025 and led VibeTrace to third prize at the IIT Madras hackathon.</p>
+          </article>
+          <div class="stat-grid">
+            <article class="glass stat"><span class="card-kicker">Academics</span><strong data-count="8.6" data-decimals="1">8.6</strong><span>CGPA</span></article>
+            <article class="glass stat"><span class="card-kicker">Research</span><strong data-count="1">1</strong><span>IEEE paper</span></article>
+            <article class="glass stat"><span class="card-kicker">Hackathon</span><strong data-count="3" data-suffix="rd">3rd</strong><span>IIT Madras prize</span></article>
+            <article class="glass stat"><span class="card-kicker">Credentials</span><strong data-count="6">6</strong><span>Listed credentials</span></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scene 3: Skill marks and categories reflect the supplied toolkit. -->
+    <section id="skills" class="scene toolkit" data-scene="The toolkit">
+      <div class="wrap">
+        <div class="scene-heading"><p class="eyebrow">03 / The toolkit</p><h2>The tools behind<br><em>the analysis.</em></h2><p>Explore my analysis methods, programming languages, cloud tools and working practices by category.</p></div>
+        <div class="filter-bar" aria-label="Filter skills">
+          <button type="button" data-skill-filter="All" aria-pressed="true">All skills</button>
+          <button type="button" data-skill-filter="Data" aria-pressed="false">Data</button>
+          <button type="button" data-skill-filter="Visualization" aria-pressed="false">Visualization</button>
+          <button type="button" data-skill-filter="Cloud" aria-pressed="false">Cloud</button>
+          <button type="button" data-skill-filter="Tools" aria-pressed="false">Tools</button>
+        </div>
+        <div class="skill-showcase">
+          <button type="button" class="skill-card glass" data-skill="Python" data-category="Data" aria-pressed="true">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-python"></use></svg></span><span class="skill-card-copy"><b>Python</b><small>Data</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="SQL" data-category="Data" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-sql"></use></svg></span><span class="skill-card-copy"><b>SQL</b><small>Data</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="PostgreSQL" data-category="Data" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-postgres"></use></svg></span><span class="skill-card-copy"><b>PostgreSQL</b><small>Data</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Data collection" data-category="Data" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-collection"></use></svg></span><span class="skill-card-copy"><b>Data collection</b><small>Data</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Power BI" data-category="Visualization" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-powerbi"></use></svg></span><span class="skill-card-copy"><b>Power BI</b><small>Visualization</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="AWS" data-category="Cloud" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-aws"></use></svg></span><span class="skill-card-copy"><b>AWS</b><small>Cloud</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Microsoft Azure" data-category="Cloud" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-azure"></use></svg></span><span class="skill-card-copy"><b>Microsoft Azure</b><small>Cloud</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Git/GitHub" data-category="Tools" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-git"></use></svg><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-github"></use></svg></span><span class="skill-card-copy"><b>Git/GitHub</b><small>Tools</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Postman" data-category="Tools" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-postman"></use></svg></span><span class="skill-card-copy"><b>Postman</b><small>Tools</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Linux" data-category="Tools" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-linux"></use></svg></span><span class="skill-card-copy"><b>Linux</b><small>Tools</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Agile" data-category="Tools" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-agile"></use></svg></span><span class="skill-card-copy"><b>Agile</b><small>Tools</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Technical documentation" data-category="Tools" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-docs"></use></svg></span><span class="skill-card-copy"><b>Technical documentation</b><small>Tools</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Data cleaning" data-category="Data" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-clean"></use></svg></span><span class="skill-card-copy"><b>Data cleaning</b><small>Data</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Exploratory data analysis" data-category="Data" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-eda"></use></svg></span><span class="skill-card-copy"><b>Exploratory data analysis</b><small>Data</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Log analysis" data-category="Data" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-docs"></use></svg></span><span class="skill-card-copy"><b>Log analysis</b><small>Data</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Data quality checks" data-category="Data" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-quality"></use></svg></span><span class="skill-card-copy"><b>Data quality checks</b><small>Data</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Data modeling" data-category="Data" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-model"></use></svg></span><span class="skill-card-copy"><b>Data modeling</b><small>Data</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Java" data-category="Tools" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-java"></use></svg></span><span class="skill-card-copy"><b>Java</b><small>Tools</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="skill-card glass" data-skill="Windows" data-category="Tools" aria-pressed="false">
+            <span class="logo-tile"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-windows"></use></svg></span><span class="skill-card-copy"><b>Windows</b><small>Tools</small></span><span class="skill-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <div class="skill-detail glass" aria-live="polite"><span class="card-kicker">Selected skill</span><strong id="skill-name">Python</strong><span id="skill-category">/ Data</span><p id="skill-usage">Used in VibeTrace and the AWS CI/CD Pipeline.</p></div>
+        <article class="glass sql-card">
+          <div class="card-top"><span class="card-kicker">SQL playground</span><span class="small-tag">Local data</span></div>
+          <p>Run a sample query against the toolkit list.</p>
+          <div class="query-actions"><button data-query="all">All skills</button><button data-query="data">Data skills</button><button data-query="cloud">Cloud skills</button></div>
+          <div class="terminal"><code id="query-code">SELECT skill FROM toolkit;</code><div id="query-results" aria-live="polite">skill
+------------------------
+Python
+SQL
+PostgreSQL
+Data collection
+Power BI
+AWS
+Microsoft Azure
+Git/GitHub
+Postman
+Linux
+Agile
+Technical documentation
+Data cleaning
+Exploratory data analysis
+Log analysis
+Data quality checks
+Data modeling
+Java
+Windows</div></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div>Python <i>✳</i> SQL <i>✳</i> Power BI <i>✳</i> AWS <i>✳</i> PostgreSQL <i>✳</i> Python <i>✳</i> SQL <i>✳</i> Power BI <i>✳</i> AWS <i>✳</i> PostgreSQL <i>✳</i></div></div>
+
+    <!-- Scene 4: Desktop pins the gallery when GSAP is available. Native scrolling is the fallback. -->
+    <section id="projects" class="scene work" data-scene="The work">
+      <div class="gallery-stage">
+        <div class="wrap gallery-heading">
+          <div class="scene-heading"><p class="eyebrow">04 / The work</p><h2>From signals to <em>decisions.</em></h2></div>
+          <div class="gallery-controls"><button class="square" id="project-prev" aria-label="Previous project">←</button><span id="project-position" aria-live="polite">01 / 03</span><button class="square" id="project-next" aria-label="Next project">→</button></div>
+        </div>
+        <div class="gallery-viewport" id="gallery-viewport" tabindex="0" aria-label="Project gallery">
+          <div class="gallery-track">
+            <article class="case case-vibe" id="vibetrace">
+              <div class="case-visual" data-project-src="" data-project-alt=""><div class="app-ui">
+ <div class="app-titlebar"><span class="app-monogram">V</span><div><b>VibeTrace</b><small>Location evidence workspace</small></div><span class="app-window-dots" aria-hidden="true">•••</span></div>
+ <div class="system-map" aria-label="Location verification flow"><span>GPS + audio</span><i>→</i><span>CNN / k-NN</span><i>→</i><span>Decision</span></div>
+ <div class="app-tabs" aria-label="Interface views"><button type="button" data-app-tab="inputs" aria-pressed="true">Evidence</button><button type="button" data-app-tab="match" aria-pressed="false">Matching</button><button type="button" data-app-tab="decision" aria-pressed="false">Decision</button></div><div class="app-pane" data-app-pane="inputs"><div class="app-overline">Input signals</div><div class="signal-grid"><div><small>Location</small><b>Browser GPS</b></div><div><small>Acoustics</small><b>Ambient audio</b></div></div><div class="wave-label"><span>Acoustic signal</span><span>Illustration</span></div><svg class="audio-wave" viewBox="0 0 320 60" aria-hidden="true"><path d="M0 30h12l4-9 5 18 5-28 5 38 6-25 6 11 5-20 6 31 5-40 6 48 6-35 6 18 5-9h10l5-12 6 23 6-34 6 43 6-27 6 13 6-19 6 28 6-38 6 46 6-29 6 13h12l5-14 6 27 6-37 6 43 6-30 6 18 6-11h10l5-10 6 20 6-26 6 33 6-22 6 10h13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg></div><div class="app-pane" data-app-pane="match" hidden><div class="app-overline">Acoustic processing</div><div class="app-flow"><span>librosa</span><i>→</i><span>PyTorch CNN</span><i>→</i><span>k-NN</span></div><p>Audio features are compared with vectors stored in PostgreSQL with pgvector.</p></div><div class="app-pane" data-app-pane="decision" hidden><div class="app-overline">Evidence decision</div><div class="app-flow"><span>GPS</span><i>+</i><span>Acoustic similarity</span><i>→</i><span>Decision engine</span></div><p>The prototype combines GPS and acoustic evidence for location verification.</p></div></div><div class="app-caption"><span>Concept interface</span><button type="button" data-open-app>Expand interface ↗</button></div></div>
+              <div class="case-copy"><p class="eyebrow">01 / Prototype</p><h3>VibeTrace</h3><p class="case-lead">Combined GPS and ambient audio evidence to verify DIGIPIN locations.</p><p class="case-badge">IIT Madras Hackathon 2026 · 3rd Prize</p>
+                <dl><dt>Problem</dt><dd>Verify location by combining browser GPS with ambient audio captured through a microphone or WAV upload.</dd><dt>What I built</dt><dd>Processed audio with librosa and a PyTorch CNN, matched vectors in PostgreSQL with k-NN, and combined evidence in a decision engine.</dd><dt>My role</dt><dd>Team Lead. Led the prototype development.</dd><dt>Tools</dt><dd>Python, librosa, PyTorch, PostgreSQL (pgvector), browser GPS</dd><dt>Link</dt><dd><a href="https://github.com/DHANUSREEV/VibeTrace">VibeTrace repository ↗</a></dd></dl>
+              </div>
+            </article>
+            <article class="case case-neuro" id="neurobridge">
+              <div class="case-visual" data-project-src="" data-project-alt=""><div class="app-ui">
+ <div class="app-titlebar"><span class="app-monogram">N</span><div><b>NeuroBridge</b><small>Assessment data workspace</small></div><span class="app-window-dots" aria-hidden="true">•••</span></div>
+ <div class="system-map" aria-label="Assessment data flow"><span>Profiles</span><i>→</i><span>Quiz + feedback</span><i>→</i><span>Queries</span></div>
+ <div class="app-tabs" aria-label="Interface views"><button type="button" data-app-tab="model" aria-pressed="true">Data model</button><button type="button" data-app-tab="queries" aria-pressed="false">Queries</button><button type="button" data-app-tab="access" aria-pressed="false">Access</button></div><div class="app-pane" data-app-pane="model"><div class="app-overline">Assessment relationships</div><div class="relation-map"><b>Profiles</b><div><span>Quiz results</span><span>Manager feedback</span></div></div></div><div class="app-pane" data-app-pane="queries" hidden><div class="app-overline">Dashboard queries</div><div class="app-flow"><span>Profiles</span><i>+</i><span>Quiz results</span><i>+</i><span>Feedback</span></div><p>Related PostgreSQL tables support assessment dashboard queries on Supabase.</p></div><div class="app-pane" data-app-pane="access" hidden><div class="app-overline">Data access</div><div class="access-mark">▣ <b>Row Level Security</b></div><p>RLS controls access to the assessment records stored on Supabase.</p></div></div><div class="app-caption"><span>Concept interface</span><button type="button" data-open-app>Expand interface ↗</button></div></div>
+              <div class="case-copy"><p class="eyebrow">02 / Prototype</p><h3>NeuroBridge</h3><p class="case-lead">Connected candidate assessment data and feedback for an inclusive neurodivergent career platform.</p><p class="case-badge">IEEE ICAAIC 2025</p>
+                <dl><dt>Problem</dt><dd>Connect profiles, quiz results and manager feedback for inclusive skills assessment.</dd><dt>What I built</dt><dd>Designed related PostgreSQL tables and dashboard queries on Supabase. Applied Row Level Security and used GPT-4 Turbo via OpenRouter for quiz questions and feedback.</dd><dt>My role</dt><dd>Authored the IEEE research paper and designed the data model and dashboard queries.</dd><dt>Tools</dt><dd>SQL, PostgreSQL, Supabase, GPT-4 Turbo, OpenRouter</dd><dt>Link</dt><dd><a href="https://ieeexplore.ieee.org/document/11330970">IEEE paper ↗</a></dd></dl>
+              </div>
+            </article>
+            <article class="case case-aws" id="aws-pipeline">
+              <div class="case-visual" data-project-src="" data-project-alt=""><div class="app-ui">
+ <div class="app-titlebar"><span class="app-monogram">A</span><div><b>AWS CI/CD</b><small>Deployment workspace</small></div><span class="app-window-dots" aria-hidden="true">•••</span></div>
+ <div class="system-map" aria-label="Deployment flow"><span>Commit</span><i>→</i><span>Build + deploy</span><i>→</i><span>Approval</span><i>→</i><span>Prod</span></div>
+ <div class="app-tabs" aria-label="Interface views"><button type="button" data-app-tab="commit" aria-pressed="true">Commit</button><button type="button" data-app-tab="build" aria-pressed="false">Build</button><button type="button" data-app-tab="dev" aria-pressed="false">Deploy Dev</button><button type="button" data-app-tab="approval" aria-pressed="false">Approval</button><button type="button" data-app-tab="production" aria-pressed="false">Production</button></div><div class="app-pane" data-app-pane="commit"><div class="app-overline">Pipeline stage</div><div class="stage-display"><span>01</span><b>CodeCommit</b></div><p>Source changes enter the AWS-native pipeline through CodeCommit.</p></div><div class="app-pane" data-app-pane="build" hidden><div class="app-overline">Pipeline stage</div><div class="stage-display"><span>02</span><b>CodeBuild</b></div><p>CodeBuild runs Python build validation.</p></div><div class="app-pane" data-app-pane="dev" hidden><div class="app-overline">Pipeline stage</div><div class="stage-display"><span>03</span><b>Deploy Dev</b></div><p>CodeDeploy deploys the validated build to a development EC2 instance.</p></div><div class="app-pane" data-app-pane="approval" hidden><div class="app-overline">Pipeline stage</div><div class="stage-display"><span>04</span><b>Manual approval</b></div><p>A manual approval step precedes production deployment.</p></div><div class="app-pane" data-app-pane="production" hidden><div class="app-overline">Pipeline stage</div><div class="stage-display"><span>05</span><b>Production</b></div><p>CodePipeline coordinates the production stage. CloudWatch and SNS provide monitoring and notifications.</p></div></div><div class="app-caption"><span>Concept interface</span><button type="button" data-open-app>Expand interface ↗</button></div></div>
+              <div class="case-copy"><p class="eyebrow">03 / TCS iON internship</p><h3>AWS-Native CI/CD Pipeline</h3><p class="case-lead">Monitored a Python deployment pipeline with CloudWatch and SNS.</p>
+                <dl><dt>Problem</dt><dd>Validate Python builds and monitor deployment activity across development and production.</dd><dt>What I built</dt><dd>Designed build validation, dev EC2 deployment and manual approval before production. Defined infrastructure with CloudFormation.</dd><dt>My role</dt><dd>Designed the pipeline and set up monitoring.</dd><dt>Tools</dt><dd>CodeCommit, CodeBuild, CodeDeploy, CodePipeline, EC2, CloudWatch, CloudTrail, SNS, CloudFormation, Python</dd><dt>Link</dt><dd><a href="#journey">Internship details ↓</a></dd></dl>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="wrap gallery-footer"><label><input type="checkbox" id="table-toggle"> Explore my data in table view</label><span>Scroll or use the arrows</span></div>
+        <div class="wrap project-table" hidden>
+          <table><caption>Project data</caption><thead><tr><th>Project</th><th>Data focus</th><th>Tools</th><th>Role</th></tr></thead><tbody>
+            <tr><th><a href="#vibetrace">VibeTrace</a></th><td>GPS and audio vectors</td><td>Python, PyTorch, pgvector</td><td>Team Lead</td></tr>
+            <tr><th><a href="#neurobridge">NeuroBridge</a></th><td>Assessment data and feedback</td><td>PostgreSQL, Supabase</td><td>Data model and queries</td></tr>
+            <tr><th><a href="#aws-pipeline">AWS CI/CD Pipeline</a></th><td>Build and deployment monitoring</td><td>CloudWatch, CodePipeline</td><td>Pipeline design</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scene 5: A live report calculated from the supplied portfolio content. -->
+    <section id="dashboards" class="scene insights" data-scene="The insights">
+      <div class="wrap">
+        <div class="scene-heading"><p class="eyebrow">05 / The insights</p><h2>Dashboards.</h2><p>Explore a live portfolio report, the toolkit distribution and the data behind my projects.</p></div>
+        <div id="report-host">
+          <article id="portfolio-report" class="report-shell" aria-label="Interactive portfolio report">
+            <header class="report-header">
+              <div class="report-brand"><span class="report-logo" aria-hidden="true">▥</span><div><small>Portfolio report</small><h3>Data overview</h3></div></div>
+              <button type="button" class="report-expand" id="report-expand">Expand report ↗</button>
+            </header>
+            <div class="report-tabs" aria-label="Report pages">
+              <button type="button" data-report-page="toolkit" aria-pressed="true">Toolkit overview</button>
+              <button type="button" data-report-page="assessment" aria-pressed="false">Assessment model</button>
+              <button type="button" data-report-page="projects" aria-pressed="false">Project inventory</button>
+            </div>
+            <div class="report-content">
+              <div class="report-page" data-report-panel="assessment" hidden>
+                <div class="assessment-heading"><div><span class="report-overline">NeuroBridge · Conceptual report</span><h4>Assessment data model</h4></div><span class="report-chip">PostgreSQL / Supabase</span></div>
+                <div class="assessment-layout">
+                  <section class="assessment-map" aria-label="Explore related assessment entities">
+                    <span class="report-overline">Related entities</span>
+                    <div class="assessment-graph">
+                      <button type="button" data-entity-view="profiles" aria-pressed="true"><span>▤</span> Profiles</button>
+                      <div class="assessment-branches">
+                        <button type="button" data-entity-view="results" aria-pressed="false"><span>▤</span> Quiz results</button>
+                        <button type="button" data-entity-view="feedback" aria-pressed="false"><span>▤</span> Manager feedback</button>
+                      </div>
+                    </div>
+                  </section>
+                  <section class="assessment-detail" aria-live="polite">
+                    <span class="report-overline">Selected entity</span><h4 id="report-entity-title">Profiles</h4>
+                    <p id="report-entity-description">Profiles connect quiz results and manager feedback in the assessment model.</p>
+                    <div class="assessment-security"><b>Row Level Security</b><span>Access control on Supabase</span></div>
+                  </section>
+                </div>
+                <p class="report-selection">Select an entity to explore its role. Relationships are shown conceptually.</p>
+              </div>
+              <div class="report-page" data-report-panel="toolkit">
+              <div class="report-kpis">
+                <div><small>Listed skills</small><strong>19</strong></div>
+                <div><small>Skill categories</small><strong>4</strong></div>
+                <div><small>Project case studies</small><strong>3</strong></div>
+              </div>
+                <div class="report-filter" aria-label="Filter skill categories">
+                  <span>Category</span>
+                  <button type="button" data-report-filter="All" aria-pressed="true">All</button>
+                  <button type="button" data-report-filter="Data" aria-pressed="false">Data</button>
+                  <button type="button" data-report-filter="Visualization" aria-pressed="false">Visualization</button>
+                  <button type="button" data-report-filter="Cloud" aria-pressed="false">Cloud</button>
+                  <button type="button" data-report-filter="Tools" aria-pressed="false">Tools</button>
+                </div>
+                <div class="report-charts">
+                  <section class="report-chart-card"><h4>Skills by category</h4><p>Number of listed skills</p>
+                    <div class="report-bars">
+                      <div data-bar-category="Data"><span>Data</span><i style="--bar:100%"></i><b>9</b></div>
+                      <div data-bar-category="Visualization"><span>Visualization</span><i style="--bar:11%"></i><b>1</b></div>
+                      <div data-bar-category="Cloud"><span>Cloud</span><i style="--bar:22%"></i><b>2</b></div>
+                      <div data-bar-category="Tools"><span>Tools</span><i style="--bar:78%"></i><b>7</b></div>
+                    </div>
+                  </section>
+                  <section class="report-chart-card"><h4>Toolkit composition</h4><p id="report-donut-sub">All listed skills</p>
+                    <div class="report-donut"><canvas id="skill-chart" role="img" aria-label="Data 9, Visualization 1, Cloud 2, Tools 7"></canvas><div><b id="report-donut-count">19</b><small>skills</small></div></div>
+                    <div class="report-legend"><span><i></i>Data</span><span><i></i>Visualization</span><span><i></i>Cloud</span><span><i></i>Tools</span></div>
+                  </section>
+                </div>
+                <p class="report-selection" id="report-selection" aria-live="polite">Showing all 19 listed skills.</p>
+              </div>
+              <div class="report-page" data-report-panel="projects" hidden>
+                <div class="report-table-wrap"><table><caption>Project data inventory</caption><thead><tr><th>Project</th><th>Data focus</th><th>Tools</th></tr></thead><tbody>
+                  <tr><th><a href="#vibetrace">VibeTrace ↗</a></th><td>GPS and acoustic vectors</td><td>Python, PyTorch, pgvector</td></tr>
+                  <tr><th><a href="#neurobridge">NeuroBridge ↗</a></th><td>Assessment data and feedback</td><td>PostgreSQL, Supabase</td></tr>
+                  <tr><th><a href="#aws-pipeline">AWS CI/CD ↗</a></th><td>Build and deployment monitoring</td><td>CloudWatch, CodePipeline</td></tr>
+                </tbody></table></div>
+              </div>
+            </div>
+            <footer class="report-foot">Source · Portfolio content · Interactive concept report</footer>
+          </article>
+        </div>
+        <!-- Add a screenshot path and description to enable each gallery tile. -->
+        <div class="uploaded-gallery" hidden>
+          <button type="button" class="dashboard-tile glass" data-src="" data-alt=""><span class="tile-art"></span><span class="tile-caption"><b>Power BI report 01</b><span>Expand ↗</span></span></button>
+          <button type="button" class="dashboard-tile glass" data-src="" data-alt=""><span class="tile-art"></span><span class="tile-caption"><b>Power BI report 02</b><span>Expand ↗</span></span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scene 6: Timeline events are limited to the supplied milestones. -->
+    <section id="journey" class="scene journey" data-scene="The path">
+      <div class="wrap">
+        <div class="scene-heading"><p class="eyebrow">06 / The path</p><h2>My learning <em>journey.</em></h2></div>
+        <div class="journey-grid">
+          <ol class="timeline">
+            <li><span class="time-label">2020–2021</span><h3>Secondary School · 100%</h3><p>Dr. Vimala Convent Matriculation Hr. Sec. School</p></li>
+            <li><span class="time-label">2021–2023</span><h3>Higher Secondary · 82.7%</h3><p>Dr. Vimala Convent Matriculation Hr. Sec. School</p></li>
+            <li><span class="time-label">Jun–Jul 2025</span><h3>Java Programming Intern</h3><p>CodeAlpha · Remote</p><p>Developed and tested Java applications, analyzed and fixed defects. <a href="https://github.com/DHANUSREEV/codeAlpha_Task">View code ↗</a></p></li>
+            <li><span class="time-label">2025</span><h3>IEEE ICAAIC publication</h3><p>NeuroBridge</p></li>
+            <li><span class="time-label">Feb–Mar 2026</span><h3>Cloud Intern (CI/CD, AWS)</h3><p>TCS iON · Remote</p><p>Built an AWS-native pipeline with Python validation, dev EC2 deployment and manual production approval. Monitored build logs, deployment status and health checks with CloudWatch and SNS, and tested failure cases.</p></li>
+            <li><span class="time-label">2026</span><h3>IIT Madras Hackathon</h3><p>VibeTrace · 3rd Prize · Team Lead</p></li>
+            <li><span class="time-label">Graduating 2027</span><h3>B.E. Computer Science and Engineering</h3><p>Panimalar Engineering College, Chennai · 2023–2027 · CGPA 8.6</p></li>
+          </ol>
+          <div class="journey-aside">
+            <article class="glass milestone-chart"><span class="card-kicker">Dated milestones</span><p class="muted small">Count of listed events by year, including planned graduation.</p><div class="timeline-chart-wrap">
+              <svg class="timeline-fallback" viewBox="0 0 300 150" role="img" aria-label="Listed milestones: 2025 two, 2026 two, 2027 one planned graduation">
+                <g stroke="currentColor" opacity=".2"><path d="M28 20H280M28 65H280M28 110H280"/></g>
+                <path d="M40 50L150 50 260 80" fill="none" stroke="currentColor" stroke-width="3"/>
+                <g fill="currentColor"><circle cx="40" cy="50" r="4"/><circle cx="150" cy="50" r="4"/><circle cx="260" cy="80" r="4"/></g>
+                <g fill="currentColor" font-size="11" text-anchor="middle"><text x="40" y="136">2025</text><text x="150" y="136">2026</text><text x="260" y="136">2027*</text></g>
+              </svg>
+              <canvas id="timeline-chart" role="img" aria-label="Listed milestones: 2025 two, 2026 two, 2027 one planned graduation"></canvas>
+            </div><p class="muted small">* Planned graduation</p></article>
+
+          </div>
+        </div>
+        <div class="credential-section">
+          <div class="scene-heading"><p class="eyebrow">Journey / Credentials</p><h2>Certifications.</h2></div>
+          <div class="credential-grid">
+          <article class="credential-card glass"><div class="issuer-marks"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-java"></use></svg></div><span class="credential-issuer">HackerRank</span><h3>Software Engineer Intern Certificate</h3></article>
+          <article class="credential-card glass">
+            <div class="issuer-marks"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-future"></use></svg></div>
+            <span class="credential-issuer">FutureSkills Prime · NASSCOM · IT-ITeS SSC · Jun 2024</span><h3>Acquiring Data</h3>
+            <span class="credential-level">Silver · 66%</span>
+          </article>
+          <article class="credential-card glass">
+            <div class="issuer-marks"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-microsoft"></use></svg><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-powerbi"></use></svg></div>
+            <span class="credential-issuer">Microsoft Learn</span><h3>Build your first data model and explore the data by using Power BI</h3><span class="credential-level">Assessment passed</span>
+            
+          </article>
+          <article class="credential-card glass">
+            <div class="issuer-marks"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-accenture"></use></svg><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-future"></use></svg></div>
+            <span class="credential-issuer">Accenture · FutureSkills Prime · Dec 2023</span><h3>SQL Fundamentals</h3>
+            
+          </article>
+          <article class="credential-card glass">
+            <div class="issuer-marks"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-azure"></use></svg></div>
+            <span class="credential-issuer">Intellipaat</span><h3>Azure Fundamentals</h3>
+            
+          </article>
+          <article class="credential-card glass">
+            <div class="issuer-marks"><svg class="logo-icon" aria-hidden="true" viewBox="0 0 48 48"><use href="#mark-nptel"></use></svg></div>
+            <span class="credential-issuer">NPTEL</span><h3>Database Management System</h3>
+            
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scene 7: The form opens the visitor's email application. -->
+    <section id="contact" class="scene contact" data-scene="Let’s talk">
+      <div class="wrap contact-grid">
+        <div><p class="eyebrow">07 / Let’s talk</p><h2>Let’s make<br><em>data clear.</em></h2><p class="contact-lead">I’m applying for Data Analyst roles.</p>
+          <div class="contact-email"><a href="mailto:dhanussrree@gmail.com">dhanussrree@gmail.com</a><button class="square" id="copy-email" aria-label="Copy email address">▢</button></div>
+          <div class="socials">
+            <a href="https://linkedin.com/in/dhanusree-v-601a08280" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 8H2v13h3V8Zm.3-4.3A1.8 1.8 0 1 0 1.7 3.7a1.8 1.8 0 0 0 3.6 0ZM22 13.5c0-4-2.1-5.8-5-5.8-2.3 0-3.4 1.3-4 2.2V8H9v13h4v-7.2c0-1.9.4-3.7 2.7-3.7s2.3 2.1 2.3 3.8V21h4v-7.5Z"/></svg> LinkedIn</a>
+            <a href="https://github.com/DHANUSREEV" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.5c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.1-1.47-1.1-1.47-.91-.62.07-.61.07-.61 1 .07 1.54 1.03 1.54 1.03.9 1.53 2.35 1.09 2.93.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 7c.85 0 1.7.11 2.5.34 1.9-1.29 2.74-1.02 2.74-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.35 4.68-4.58 4.93.36.31.68.92.68 1.86v2.58c0 .27.18.59.69.48A10 10 0 0 0 12 2Z"/></svg> GitHub</a>
+          </div><p class="muted">Chennai, Tamil Nadu · +91 9360371635 · English, Tamil</p>
+        </div>
+        <form class="glass contact-form" id="contact-form">
+          <span class="card-kicker">Email Dhanusree</span>
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+          <label>Message<textarea name="message" required rows="4"></textarea></label>
+          <button class="btn primary" type="submit">Open email draft ↗</button>
+          <p class="muted small">This opens your email app with the message filled in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>Dhanusree V</span><a href="#hero">Back to top ↑</a></div></footer>
+
+  <div class="quick-contact"><button type="button" id="hire-toggle" aria-expanded="false" aria-controls="hire-card"><i class="pulse-dot"></i> Hire me</button><div id="hire-card" class="glass" hidden><strong>Dhanusree V</strong><p>Data Analyst roles</p><a href="#contact">Contact me →</a></div></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="burst" class="burst" aria-hidden="true"></div>
+
+  <dialog id="command-dialog" class="modal command-modal" aria-labelledby="command-title">
+    <div class="modal-head"><h2 id="command-title">Jump to</h2><button class="square" data-close="command-dialog" aria-label="Close search">×</button></div>
+    <input id="command-search" type="search" placeholder="Search scenes or projects…" autocomplete="off">
+    <div id="command-list"></div>
+  </dialog>
+  <dialog id="resume-dialog" class="modal resume-modal" aria-labelledby="resume-title">
+    <div class="modal-head"><h2 id="resume-title">Resume preview</h2><button class="square" data-close="resume-dialog" aria-label="Close resume">×</button></div>
+    <object data="resume.pdf" type="application/pdf" aria-label="Dhanusree V resume"><p>PDF preview is unavailable in this browser. Use the download button below.</p></object>
+    <a class="btn primary" href="resume.pdf" download>Download Resume ↓</a>
+  </dialog>
+  <dialog id="report-dialog" class="modal report-dialog" aria-labelledby="report-dialog-title">
+    <div class="modal-head"><h2 id="report-dialog-title">Expanded report</h2><button type="button" class="square" id="report-close" aria-label="Close report">×</button></div>
+    <div id="report-dialog-content"></div>
+  </dialog>
+  <dialog id="app-dialog" class="modal app-dialog" aria-labelledby="app-dialog-title">
+    <div class="modal-head"><h2 id="app-dialog-title">Project interface</h2><button type="button" class="square" id="app-close" aria-label="Close interface">×</button></div>
+    <div id="app-dialog-content"></div>
+    <p class="muted small">Interactive concept based on the supplied project description.</p>
+  </dialog>
+  <dialog id="image-dialog" class="modal" aria-labelledby="image-title">
+    <div class="modal-head"><h2 id="image-title">Dashboard preview</h2><button class="square" data-close="image-dialog" aria-label="Close dashboard preview">×</button></div>
+    <div id="image-content"></div>
+  </dialog>
+</body>
+</html>
+
